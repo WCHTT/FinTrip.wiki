@@ -8,7 +8,7 @@ User: To purchase on Owner's behalf from abroad.
 
 Owner: The one who request user to buy the goods.
 
-The following required functionality:
+[Required Functionality]
 
 *User can add new to-buy item from camera (or text).
 
